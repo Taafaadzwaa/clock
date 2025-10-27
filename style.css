@@ -1,0 +1,36 @@
+body {
+  background: #ff0095;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.clock-heading {
+  font-size: 3rem;
+  margin-bottom: 30px; /* this will be the space between heading and clock */
+  color: #ffffff;
+  text-shadow: #f39dcf;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.clock-container {
+  background: rgb(240, 132, 191);
+  padding: 50px 70px;
+  border-radius: 20px;
+  box-shadow: #140909;
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+#clock {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 4px;
+}
